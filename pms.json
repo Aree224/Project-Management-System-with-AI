@@ -1,0 +1,6 @@
+[
+    {"ID":"P001","Name":"iPhone17","Category":"Mobile","Price":"100","Quantity":"10","Brand":"Apple","Actions":"Edit:Delete"},
+    {"ID":"P002","Name":"Smartwatch","Category":"Watch","Price":"200","Quantity":"5","Brand":"Rolx","Actions":"Edit:Delete"},
+    {"ID":"P003","Name":"ToteBag","Category":"Bag","Price":"300","Quantity":"2","Brand":"Coach","Actions":"Edit:Delete"},
+    {"ID":"P004","Name":"S26","Category":"Mobile","Price":"400","Quantity":"10","Brand":"Samsung","Actions":"Edit:Delete"}
+]

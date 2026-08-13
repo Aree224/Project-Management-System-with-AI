@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Mangement System</title>
+    <link rel="stylesheet" href="pms.css">
+</head>
+<body>
+    <div class="div">
+    <head class="bh1">
+        <div class="hd1">
+            <h2 class="hh">Product Mangement System</h2>
+        </div>
+    </head>
+    <section class="bs1">
+        <div class="sda">
+            <div class="d1"><h4>Add New Product</h4></div>
+            <div class="d2">
+                <div style="margin-top: 10px; margin-left: 80px;">
+                    <label for="ID">ID</label>
+                    <div><input type="text" placeholder="Enter Product ID" id="prodID"></div>
+                </div><br>
+                <div style="margin-top: 10px; margin-left: 160px;">
+                    <label for="Product Name">Product Name</label>
+                    <div><input type="text" placeholder="Enter Product Name" id="prodName"></div>
+                </div><br>
+                <div style="margin-top: 80px; margin-left: -510px;">
+                    <label for="Category">Category</label>
+                    <div style="width: 175px; height: 30px;">
+                    <select class="select" id="prodCategory" >
+                        <optgroup label="Mobile">
+                            <option value="iPhone">iPhone17</option>
+                            <option value="Samsung">S26</option>
+                        </optgroup>
+                        <optgroup label="Watch">
+                            <option value="Samrtwatch">Samrtwatch</option>
+                            <option value="Watch">Dail</option>
+                        </optgroup>
+                        <optgroup label="Bag">
+                            <option value="Totebag">Totebag</option>
+                            <option value="Handbag">Handbag</option>
+                        </optgroup>
+                    </select>
+                </div><br>
+                <div style="margin-top: -70px; margin-left: 335px; ">
+                    <label for="Price">Price ($)</label>
+                    <div><input type="text" placeholder="Enter Price" id="prodPrice"></div>
+                </div><br>
+                <div style="margin-bottom: 50px; margin-left: 0px;">
+                    <label for="Quantity">Quantity</label>
+                    <div><input type="text" placeholder="Enter Quantity" id="prodQuantity"></div>
+                </div><br>
+                <div style="margin-top: -120px; margin-left: 335px;">
+                    <label for="Brand">Brand</label>
+                    <div><input type="text" placeholder="Enter Brand" id="prodBrand"></div>
+                </div>
+                <div class="d3">
+                    <div style=" width: 100px;margin-left: 20px">
+                        <button type="submit" class="a" id="addbutton">Add Product</button>
+                    </div>
+                    <div style=" width: 70px; margin-left: 20px;">
+                        <button type="submit" class="b" id="resetbutton">Reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <div class="sdb">
+            <div class="bd1"><h4 style="margin-top: 2px;">Search & Filter</h4></div>
+            <div class="bd2">
+                <input type="text" placeholder="Search by name,brand..." class="inputb" id="searchInput">
+                <button type="button" class="search" id="searchBtn">Search</button>
+            </div>
+            <div class="bd3">
+                <select class="select" id="categoryFilter">
+                        <option value="all" selected>All Categories</option>
+                        <optgroup label="Mobile">
+                            <option value="Mobile">iPhone17</option>
+                            <option value="Mobile">S26</option>
+                        </optgroup>
+                        <optgroup label="Watch">
+                            <option value="Watch">Samrtwatch</option>
+                            <option value="Watch">Dail</option>
+                        </optgroup>
+                        <optgroup label="Bag">
+                            <option value="Bag">Totebag</option>
+                            <option value="Bag">Handbag</option>
+                        </optgroup>
+                </select>
+            </div>
+            <div class="bd4" >
+                <select class="select" id="brandFilter">
+                    <option value="all" selected>All Brands</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Rolex">Rolex</option>
+                    <option value="Coach">Coach</option>
+                </select>
+            </div>
+        </div>
+        <br>
+        <div class="sdc">
+            <div class="cd1"><h4>Product List</h4></div>
+            <table class="table" id="table" style="border-radius: 5px;">
+                <thead>
+                    <tr style="background-color:rgba(211, 218, 221, 0.733);">
+                        <th onclick="handleSort('ID')">ID</th>
+                        <th onclick="handleSort('Name')">Name</th>
+                        <th onclick="handleSort('Category')">Category</th>
+                        <th onclick="handleSort('Price')">Price</th>
+                        <th onclick="handleSort('Quantity')">Quantity</th>
+                        <th onclick="handleSort('Brand')">Brand</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+        </div><br>
+        <div class="sdd">
+        <input type="text" id="AskAI" placeholder="Ask something">
+        <button onclick="askAI()">Send</button>
+        <p id="response"></p>
+        </div>
+    </section>
+    
+</body>
+<!--<script src="pms.js"></script>-->
+<script src="Script.js"></script>
+</html>

@@ -1,0 +1,142 @@
+HTML:
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Mangement System</title>
+    <link rel="stylesheet" href="pms.css">
+</head>
+<body>
+    <div class="div">
+    <head class="bh1">
+        <div class="hd1">
+            <h2 class="hh">Product Mangement System</h2>
+        </div>
+    </head>
+    <section class="bs1">
+        <div class="sd1">
+            <table class="table" id="table" style="border-radius: 5px;">
+                <thead style="background-color: rgba(238, 240, 241, 0.534);">
+                    <th style="padding: 3px;"><b>Product List</b></th>
+                    <!--<td>Product List</td>-->
+                    <!---<tr style="width: 50px;">
+                       <td>Product List</td>
+                    </tr>-->
+                </thead>
+                <thead>
+                    <tr style="background-color:rgba(238, 240, 241, 0.534);">
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Brand</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tr>
+                    <th></th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tbody id="tbody"></tbody>
+            </table>
+        </div>
+    </section>
+    </div>
+</body>
+<script src="pms.js"></script>
+</html>
+
+CSS:
+.div{
+    border: 0.5px solid rgba(128, 128, 128, 0.336);
+    height: 620px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.hd1{
+    flex-direction: row;
+    height: 50px;
+    align-items: center;
+}
+.bs1{
+    margin-top: 10px;
+}
+.sd1{
+    width: 1315px;
+    height: 300px;
+    margin-left: 17px;
+    border: 0.5px solid rgba(128, 128, 128, 0.404);
+    border-radius: 5px;
+}
+/*.hh{
+    align-items: center;
+}*/
+table,th,td{
+    border: 0.5px solid rgba(128, 128, 128, 0.397);
+    border-collapse: collapse;
+    
+}
+table{
+    width: 1315px;
+    /*margin-bottom:-20px;*/
+}
+
+JSON:
+[
+    {"ID":"P001","Name":"iPhone17","Category":"Mobile","Price":"100","Quantity":"10","Brand":"Apple","Actions":"Edit:Delete"},
+    {"ID":"P002","Name":"Smartwatch","Category":"Watch","Price":"200","Quantity":"5","Brand":"Rolx","Actions":"Edit:Delete"},
+    {"ID":"P003","Name":"ToteBag","Category":"Bag","Price":"300","Quantity":"2","Brand":"Coach","Actions":"Edit:Delete"}
+]
+
+JS:
+//fetch('./pms.json')
+//.then(res => res.json())
+//.then(data =>{
+    //data?.forEach(
+        //product=>{
+            //console.log('product',product)
+            //table.innerHTML += `
+            //<tr>
+            //<td>${product.ID}</td>
+            //<td>${product.Name}</td>
+            //<td>${product.Category}</td>
+            //<td>${product.Price}</td>
+            //<td>${product.Quantity}</td>
+            //<td>${product.Brand}</td>
+            //<td><button>Edit</button><button>Delete</button></td>
+            //</tr>
+            //`;
+        //}
+    //)
+//} )
+
+//const product = '{"ID":P001,"Name":"iPhone17","Category":"Mobile","Price":"100","Quantity":"10","Brand":"Apple}';
+//const data = JSON.parse(data);
+//document.getElementById.textContent = product.ID;
+
+const table = document.getElementById("table");
+for(const product of product){
+    const row = table.insertRow();
+    const ID =  row.insertCell();
+    const Name = row.insertCell();
+    const Category = row.insertCell();
+    const Price = row.insertCell();
+    const Quantity = row.insertCell();
+    const Brand = row.insertCell();
+
+    IDCell.textContent = product.ID;
+    NameCell.textContent = product.Name;
+    CategoryCell.textContent = product.Category;
+    priceCell.textContent = "$" + product.Price;
+    priceCell.textContent = "$" + product.Quantity;
+    priceCell.textContent = product.Brand;
+}
